@@ -2,6 +2,8 @@
 
 A minimal black, white and red theme for **KDE Plasma 6 on Fedora**, inspired by Nothing OS: dot-matrix clocks, monochrome icons, a slim top bar, a floating dock and matching apps.
 
+![Desktop with dot-matrix clock, weather, battery, system stats and music widgets, a slim top bar and a dock](assets/screenshot.png)
+
 > Unofficial fan project. Not affiliated with or endorsed by Nothing Technology Limited or KDE.
 
 ## Install
