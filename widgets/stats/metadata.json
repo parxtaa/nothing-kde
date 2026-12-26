@@ -1,0 +1,1 @@
+{"KPackageStructure":"Plasma/Applet","KPlugin":{"Id":"local.nothing.stats","Name":"Nothing Stats","Description":"CPU, memory and disk in dots","Icon":"utilities-system-monitor","Category":"System Information","License":"MIT","Version":"1.0"},"X-Plasma-API-Minimum-Version":"6.0"}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"><kcfgfile name=""/><group name="General">
+<entry name="city" type="String"><default>London</default></entry>
+<entry name="latitude" type="Double"><default>51.51</default></entry>
+<entry name="longitude" type="Double"><default>-0.13</default></entry>
+</group></kcfg>

@@ -1,0 +1,22 @@
+{
+ "name": "nothing-dark",
+ "displayName": "Nothing Dark",
+ "description": "Black, white and red theme matching the desktop",
+ "version": "1.0.0",
+ "publisher": "local",
+ "engines": {
+  "vscode": "^1.80.0"
+ },
+ "categories": [
+  "Themes"
+ ],
+ "contributes": {
+  "themes": [
+   {
+    "label": "Nothing Dark",
+    "uiTheme": "vs-dark",
+    "path": "./themes/nothing.json"
+   }
+  ]
+ }
+}

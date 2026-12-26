@@ -1,0 +1,13 @@
+/* Nothing theme: new tab page */
+@-moz-document url("about:home"), url("about:newtab"), url("about:privatebrowsing") {
+  :root, body {
+  --color-violet-10: #ff8a8e !important; --color-violet-20: #ff5a5f !important; --color-violet-30: #d71921 !important; --color-violet-50: #d71921 !important; --color-violet-60: #b8151c !important; --color-violet-70: #9a1218 !important;
+  --color-accent-primary: #d71921 !important; --color-accent-primary-hover: #ec2f37 !important; --color-accent-primary-active: #b8151c !important; --color-accent-primary-selected: #d71921 !important;
+  --button-text-color-primary: #fff !important; --button-text-color-primary-hover: #fff !important; --button-text-color-primary-active: #fff !important;
+  --background-color-box: #121212 !important; --background-color-canvas: #0a0a0a !important; --card-background-color: #121212 !important;
+  --newtab-background-card: #121212 !important;
+  --newtab-background-color: #000 !important; --newtab-background-color-secondary: #121212 !important; --newtab-primary-action-background: #d71921 !important; --newtab-text-primary-color: #f0f0f0 !important;
+    background: #000 radial-gradient(circle, #262626 1.5px, transparent 2px) 0 0 / 24px 24px !important; font-family: Inter, sans-serif !important; }
+  /* just the search bar */
+  .logo-and-wordmark { display: none !important; }
+}

@@ -1,0 +1,31 @@
+/* Nothing theme: black, white, red */
+:root {
+  --nd-bg: #0a0a0a; --nd-black: #000; --nd-line: #242424; --nd-fg: #f0f0f0; --nd-dim: #8c8c8c; --nd-red: #d71921;
+  --lwt-accent-color: var(--nd-bg) !important;
+  --lwt-text-color: var(--nd-fg) !important;
+  --toolbar-bgcolor: var(--nd-bg) !important;
+  --toolbar-color: var(--nd-fg) !important;
+  --toolbar-field-background-color: #1a1a1a !important;
+  --toolbar-field-color: var(--nd-fg) !important;
+  --toolbar-field-focus-background-color: var(--nd-black) !important;
+  --toolbar-field-focus-border-color: var(--nd-red) !important;
+  --focus-outline-color: var(--nd-red) !important;
+  --tab-selected-bgcolor: #242424 !important;
+  --tab-selected-textcolor: #fff !important;
+  --arrowpanel-background: var(--nd-bg) !important;
+  --arrowpanel-color: var(--nd-fg) !important;
+  --arrowpanel-border-color: var(--nd-line) !important;
+  --sidebar-background-color: var(--nd-bg) !important;
+  --sidebar-text-color: var(--nd-fg) !important;
+  --chrome-content-separator-color: var(--nd-line) !important;
+  --tabpanel-background-color: var(--nd-black) !important;
+  --color-violet-10: #ff8a8e !important; --color-violet-20: #ff5a5f !important; --color-violet-30: #d71921 !important; --color-violet-50: #d71921 !important; --color-violet-60: #b8151c !important; --color-violet-70: #9a1218 !important;
+  --color-accent-primary: #d71921 !important; --color-accent-primary-hover: #ec2f37 !important; --color-accent-primary-active: #b8151c !important; --color-accent-primary-selected: #d71921 !important;
+  --button-text-color-primary: #fff !important; --button-text-color-primary-hover: #fff !important; --button-text-color-primary-active: #fff !important;
+  --background-color-box: #121212 !important; --background-color-canvas: #0a0a0a !important; --card-background-color: #121212 !important;
+}
+#navigator-toolbox, #nav-bar, #TabsToolbar, #PersonalToolbar { background-color: var(--nd-bg) !important; background-image: none !important; }
+#navigator-toolbox { font-family: Inter, sans-serif !important; border-bottom: 1px solid var(--nd-line) !important; }
+.tabbrowser-tab:not([selected]) .tab-label { color: var(--nd-dim) !important; }
+#urlbar ::selection { background: var(--nd-red) !important; color: #fff !important; }
+.tabbrowser-tab { --tab-border-color-selected: #3a3a3a !important; --tab-border-color-selected-leading: #3a3a3a !important; --tab-border-color-selected-trailing: #3a3a3a !important; --tab-border-color-accent: #3a3a3a !important; }
